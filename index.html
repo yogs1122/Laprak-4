@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tik Tak Top</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<!-- Start Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Tik Tak Top</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Layanan</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#pendaftaran">Pendaftaran Anggota</a></li>
+            <li><a class="dropdown-item" href="#layanan">Informasi Layanan</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#kelas">Kelas</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- End Navbar-->
+
+
+<!--Start Jumbotron -->
+<section id="home" class="bg-primary text-white text-center py-5">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Selamat Datang di Tik Tak Top Course</h1>
+    <p class="lead">Lembaga Kursus Komputer Terpercaya</p>
+    <img src="img/kursus.jpg"  class="img-fluid w-100 home-image" alt="Ilustrasi Kursus Komputer">
+  </div>
+</section>
+
+<!-- Start About -->
+<section id="about" class="py-5">
+  <div class="container text-center">
+    <h2>About</h2>
+    <p>Tik Tak Top Course adalah lembaga kursus komputer yang menyediakan berbagai pelatihan IT.</p>
+  </div>
+</section>
+<!-- End About -->
+
+<!-- Start Layanan-->
+<section id="pendaftaran" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Form Pendaftaran Anggota</h2>
+    <form id="formPendaftaran">
+
+      <!-- DATA PESERTA -->
+      <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-primary text-white fw-bold">
+          Data Peserta
+        </div>
+        <div class="card-body">
+
+          <div class="mb-3">
+            <label class="form-label">Nama Lengkap</label>
+            <input type="text" class="form-control" name="nama" required>
+          </div>
+
+          
+      <div class="mb-3">
+        <label class="form-label">Program Kursus</label>
+        <select class="form-select" name="program" required>
+          <option value="">-- Pilih Program --</option>
+          <option>Desain Grafis</option>
+          <option>Web Programming</option>
+          <option>Data Analysis</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">NIK / Nomor Induk</label>
+        <input type="text" class="form-control" name="nik" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Alamat</label>
+        <textarea class="form-control" name="alamat" required></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Nomor WhatsApp</label>
+        <input type="text" class="form-control" name="wa" required>
+      </div>
+
+        </div>
+      </div>
+
+      <!-- PILIHAN KELAS -->
+      <div class="card mb-4 border-success shadow-sm">
+        <div class="card-header bg-success text-white fw-bold">
+          Pilihan Kelas / Program Kursus
+        </div>
+        <div class="card-body">
+
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="kelas" value="Kelas Dasar Web" required>
+            <label class="form-check-label">
+              Kelas Dasar Web
+            </label>
+          </div>
+
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="kelas" value="Kelas Python Pemula">
+            <label class="form-check-label">
+              Kelas Python Pemula
+            </label>
+          </div>
+
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="kelas" value="Kelas Excel untuk Data">
+            <label class="form-check-label">
+              Kelas Excel untuk Data
+            </label>
+          </div>
+
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">
+        Daftar Sekarang
+      </button>
+    </form>
+
+    <div id="alertSuccess" class="alert alert-success mt-3 d-none">
+      Data berhasil dikirim!
+    </div>
+
+  </div>
+</section>
+<!-- End Layanan -->
+
+<!-- Start Kelas -->
+<section id="kelas" class="py-5">
+  <div class="container text-center">
+    <h2 class="text-center mb-4">Daftar Kelas</h2>
+    <p>Pilihan kelas unggulan yang tersedia di Tik Tak Top Course</p> 
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Kelas Dasar Web</h5>
+            <p class="card-text">
+              Belajar HTML, CSS, dan Bootstrap untuk membuat website modern.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Kelas Python Pemula</h5>
+            <p class="card-text">
+              Dasar pemrograman Python untuk data dan otomasi.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Kelas Excel untuk Data</h5>
+            <p class="card-text">
+              Pengolahan dan analisis data menggunakan Microsoft Excel.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Kelas -->
+
+<!-- Start Informasi Layanan-->
+<section id="layanan" class="py-5">
+  <div class="container text-center">
+    <h2 class="text-center mb-4">Informasi Layanan</h2>
+    <p>Tik Tak Top Course menyediakan berbagai layanan kursus komputer yang dirancang
+      untuk meningkatkan keterampilan digital peserta secara praktis dan profesional.</p>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Instruktur Berpengalaman</h5>
+            <p class="card-text">
+              Materi diajarkan oleh instruktur profesional yang berpengalaman di bidang
+              industri dan pendidikan.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Materi Up to Date</h5>
+            <p class="card-text">
+              Kurikulum disesuaikan dengan kebutuhan industri terkini seperti web,
+              data analysis, dan desain grafis.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Sertifikat Resmi</h5>
+            <p class="card-text">
+              Peserta akan mendapatkan sertifikat resmi setelah menyelesaikan kursus
+              sebagai bukti kompetensi.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Pembelajaran Fleksibel</h5>
+            <p class="card-text">
+              Tersedia kelas offline dan online yang dapat disesuaikan dengan jadwal peserta.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Biaya Terjangkau</h5>
+            <p class="card-text">
+              Biaya kursus terjangkau dengan kualitas pembelajaran yang optimal.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Bimbingan Karier</h5>
+            <p class="card-text">
+              Peserta mendapatkan bimbingan dan arahan karier setelah menyelesaikan kursus.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Informasi Layanan -->
+
+
+<!-- Start Footer -->
+<footer class="bg-dark text-white text-center py-4">
+  <p>Alamat: Jl. Gesikan Km.8</p>
+  <p>Contact: 08123456789</p>
+  <p>Instagram | Facebook | WhatsApp</p>
+</footer>
+<!-- End Footer -->
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- Script Google Sheets -->
+<script>
+const scriptURL = "PASTE_URL_WEB_APP_APPS_SCRIPT_DI_SINI";
+const form = document.getElementById("formPendaftaran");
+
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  fetch(scriptURL, { method: "POST", body: new FormData(form)})
+    .then(() => {
+      document.getElementById("alertSuccess").classList.remove("d-none");
+      form.reset();
+    })
+    .catch(error => alert("Error!", error.message));
+});
+</script>
+
+</body>
+</html>

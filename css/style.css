@@ -1,0 +1,139 @@
+/* GLOBAL */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0b0f2b;
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(10, 15, 50, 0.95) !important;
+  backdrop-filter: blur(6px);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+section {
+  scroll-margin-top: 80px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+section:not(:last-child) {
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+
+
+/* HERO / JUMBOTRON */
+#home {
+  background: radial-gradient(circle at right, #1c2160, #0b0f2b);
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+#home h1 {
+  font-size: 3rem;
+}
+
+#home p {
+  color: #cfd3ff;
+}
+
+#home {
+  background: radial-gradient(circle at right, #1c2160, #0b0f2b);
+}
+
+.home-image {
+  max-height: 420px;
+  object-fit: cover;
+}
+
+
+/* ABOUT */
+#about {
+  background: transparent;
+}
+
+#about p {
+  color: #cfd3ff;
+}
+
+/* FORM */
+#pendaftaran {
+  background: linear-gradient(135deg, #141955, #0b0f2b);
+}
+
+.card {
+  background: #151a4b;
+  border: none;
+  color: #fff;
+}
+
+.card-header {
+  border-bottom: none;
+}
+
+.form-control,
+.form-select {
+  background: #0e133a;
+  border: 1px solid #2a2f7a;
+  color: #fff;
+}
+
+.form-control::placeholder {
+  color: #aaa;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #5b6cff;
+  box-shadow: none;
+  background: #0e133a;
+  color: #fff;
+}
+
+/* RADIO */
+.form-check-input {
+  background-color: #0e133a;
+  border: 1px solid #5b6cff;
+}
+
+.form-check-input:checked {
+  background-color: #5b6cff;
+  border-color: #5b6cff;
+}
+
+/* LAYANAN */
+#layanan {
+  background: transparent;
+}
+
+#layanan .card {
+  transition: 0.3s;
+}
+
+#layanan .card:hover {
+  transform: translateY(-10px);
+  background: #1f256d;
+}
+
+/* BUTTON */
+.btn-primary {
+  background: #5b6cff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #3f4dff;
+}
+
+/* FOOTER */
+footer {
+  background: #05071a !important;
+  color: #cfd3ff;
+}
